@@ -289,7 +289,8 @@ def run():
 
     MAX_TRIPS = 30
     # all_trips_details = get_trip_details([int(trip['trip_short_name']) for trip in trips[:MAX_TRIPS]])
-    all_trips_details = get_trip_details([int(trip['trip_short_name']) for trip in trips])
+    # all_trips_details = get_trip_details([int(trip['trip_short_name']) for trip in trips]) // TODO: use travel-api for this
+    all_trips_details = {}
 
     processed_trips = 0
 
